@@ -32,3 +32,5 @@ For my complete publication record, see [ORCID](https://orcid.org/0009-0005-9233
 ## Collaboration
 
 Interested in interdisciplinary collaborations in semiconductor research, computational materials, scientific software, AI-driven workflows, and instrumentation.
+
+Academic profile: [Semantic Scholar](https://www.semanticscholar.org/author/Bin-Yameen/2561515162)
