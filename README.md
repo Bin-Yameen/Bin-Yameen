@@ -22,6 +22,10 @@ I integrate materials science, semiconductor device research, computational mode
 - **Sejong University, South Korea** — Integrated MS–PhD in Advanced Materials and Nanotechnology / AI Convergence Engineering (2025–present)
 - **PIEAS, Islamabad, Pakistan** — BS in Metallurgy and Materials Engineering (2020–2024)
 
+## Teaching experience
+
+- **Graduate Teaching Assistant — Sejong University** (Fall 2025 and Fall 2026; September–December of each year)
+
 ## Selected publications
 
 - *3D porous cuprous oxide foam integrated with graphene for supercapacitor applications*, Journal of Energy Storage (2026). [DOI](https://doi.org/10.1016/j.est.2026.120523)
